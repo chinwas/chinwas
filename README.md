@@ -2,11 +2,6 @@
 
 Student at the Indian Institute of Science (IISc), Bengaluru. I work on computational physics: stochastic thermodynamics, observational cosmology and black-hole thermodynamics.
 
-## Research
-
-**[An 11-state counterexample to the dissipation–coherence conjecture](https://github.com/chinwas/dissipation-coherence-11-states)** (December 2026)<br>
-A Markov jump process with 11 states and whole-number rates that falls just below the conjectured bound (R = 0.99645, where the conjecture requires R ≥ 1). Two separate programs check it in exact arithmetic. Not yet peer reviewed.
-
 ## Projects
 
 | Project | About | Built with |
