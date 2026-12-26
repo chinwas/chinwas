@@ -2,6 +2,8 @@
 
 Student at the Indian Institute of Science (IISc), Bengaluru. I work on computational physics: stochastic thermodynamics, observational cosmology and black-hole thermodynamics.
 
+Website: [chinwas.github.io](https://chinwas.github.io), with a live simulation of my latest result.
+
 ## Projects
 
 | Project | About | Built with |
