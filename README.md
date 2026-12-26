@@ -1,30 +1,26 @@
-<h1 align="center">Hi 👋, I'm Chinmay Wasnik</h1>
-<h3 align="center">Wannabe Coder</h3>
+# Chinmay Wasnik
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=chinwas&label=Profile%20views&color=0e75b6&style=flat" alt="chinwas" /> </p>
+Student at the Indian Institute of Science (IISc), Bengaluru. I work on computational physics: stochastic thermodynamics, observational cosmology and black-hole thermodynamics.
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+## Research
 
-- 🔭 I’m currently working on **Mobius Strip in C++**
+**[An 11-state counterexample to the dissipation–coherence conjecture](https://github.com/chinwas/dissipation-coherence-11-states)** (December 2026)<br>
+A Markov jump process with 11 states and whole-number rates that falls just below the conjectured bound (R = 0.99645, where the conjecture requires R ≥ 1). Two separate programs check it in exact arithmetic. Not yet peer reviewed.
 
-- 🌱 I’m currently learning **C++, Python**
+## Projects
 
-- 💬 Ask me about **nothing**
+| Project | About | Built with |
+|---|---|---|
+| [Observational Cosmology](https://github.com/chinwas/Observational_Cosmology) | Estimates the Hubble constant, matter density and dark-energy equation of state from Cepheid variables and Pantheon Type Ia supernovae, comparing three MCMC samplers | Python, Jupyter, emcee |
+| [Light Watchers](https://github.com/chinwas/Light_Watchers) | Looks for exoplanet transits in Kepler light curves with box least squares and a 1D CNN with attention. Joint project | Python, Jupyter |
+| [Black Holes and Entropy](https://github.com/chinwas/Black-Hole-And-Entropy) | Slides on Bekenstein's 1973 paper and the generalized second law. Joint presentation | LaTeX (Beamer) |
+| [Agar-rithm](https://github.com/chinwas/Evolution-Agarithm) | Simulates two cell populations competing for food, with a trade-off between strength and agility ([run it in the browser](https://chinwas.github.io/agarithm.github.io/agar.html)) | Python, JavaScript |
+| [C-Mobius](https://github.com/chinwas/C-Mobius) | Animated ASCII Möbius strip for the terminal | C++ |
 
-- 📫 How to reach me **chinmayw@iisc.ac.in**
+## Tools
 
-- ⚡ Fun fact **chinwas stands for chinmay wasnik**
+Python (NumPy, SciPy, pandas, Matplotlib), C++, Jupyter, LaTeX, Git
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codeforces.com/profile/cw_iisc" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="cw_iisc" height="30" width="40" /></a>
-</p>
+## Contact
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=chinwas&show_icons=true&locale=en&layout=compact" alt="chinwas" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=chinwas&show_icons=true&locale=en" alt="chinwas" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=chinwas&" alt="chinwas" /></p>
+[chinmayw@iisc.ac.in](mailto:chinmayw@iisc.ac.in)
